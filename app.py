@@ -15,7 +15,7 @@ st.set_page_config(
 )
 
 st.title("🎄 Wesołych Świąt! 🎄")
-st.write("Zimowa kraina z bałwankiem i padającym śniegiem ☃️")
+st.write("Zimowa kraina z bałwankiem, prezentami i padającym śniegiem ☃️")
 
 # ==========================================
 # 2. ŻYCZENIA DLA UŻYTKOWNIKA
@@ -264,7 +264,100 @@ ax.plot(
 )
 
 # ==========================================
-# 13. PŁATKI ŚNIEGU
+# 13. PREZENTY ŚWIĄTECZNE 🎁
+# ==========================================
+
+# Pierwszy prezent - czerwony
+prezent1 = patches.Rectangle(
+    (0.8, 0.3), 1.3, 1.1,
+    facecolor="#D62828",
+    edgecolor="#FFD166",
+    linewidth=3
+)
+ax.add_patch(prezent1)
+
+# Wstążka pierwszego prezentu
+ax.plot(
+    [1.45, 1.45], [0.3, 1.4],
+    color="#FFD166",
+    linewidth=5
+)
+ax.plot(
+    [0.8, 2.1], [0.85, 0.85],
+    color="#FFD166",
+    linewidth=5
+)
+
+# Kokarda pierwszego prezentu
+ax.plot(
+    [1.45, 1.2, 1.3, 1.45, 1.6, 1.7, 1.45],
+    [1.4, 1.65, 1.8, 1.55, 1.8, 1.65, 1.4],
+    color="#FFD166",
+    linewidth=3
+)
+
+# Drugi prezent - zielony
+prezent2 = patches.Rectangle(
+    (7.8, 0.3), 1.3, 1.1,
+    facecolor="#2A9D8F",
+    edgecolor="#FFD166",
+    linewidth=3
+)
+ax.add_patch(prezent2)
+
+# Wstążka drugiego prezentu
+ax.plot(
+    [8.45, 8.45], [0.3, 1.4],
+    color="#FFD166",
+    linewidth=5
+)
+ax.plot(
+    [7.8, 9.1], [0.85, 0.85],
+    color="#FFD166",
+    linewidth=5
+)
+
+# Kokarda drugiego prezentu
+ax.plot(
+    [8.45, 8.2, 8.3, 8.45, 8.6, 8.7, 8.45],
+    [1.4, 1.65, 1.8, 1.55, 1.8, 1.65, 1.4],
+    color="#FFD166",
+    linewidth=3
+)
+
+# Trzeci prezent - złoty
+prezent3 = patches.Rectangle(
+    (2.1, 0.2), 0.9, 0.75,
+    facecolor="#FFD166",
+    edgecolor="#D62828",
+    linewidth=2
+)
+ax.add_patch(prezent3)
+
+# Wstążka trzeciego prezentu
+ax.plot(
+    [2.55, 2.55], [0.2, 0.95],
+    color="#D62828",
+    linewidth=4
+)
+ax.plot(
+    [2.1, 3.0], [0.58, 0.58],
+    color="#D62828",
+    linewidth=4
+)
+
+# Napis świąteczny
+ax.text(
+    5, 1.5,
+    "HO! HO! HO!",
+    fontsize=15,
+    color="#D62828",
+    fontweight="bold",
+    ha="center"
+)
+
+# ==========================================
+# 14. PŁATKI ŚNIEGU
 # ==========================================
 
 for i in range(60):
@@ -278,7 +371,7 @@ for i in range(60):
     rysuj_snieg(x, y, rozmiar)
 
 # ==========================================
-# 14. NAPISY ŚWIĄTECZNE
+# 15. NAPISY ŚWIĄTECZNE
 # ==========================================
 
 ax.text(
@@ -300,11 +393,11 @@ ax.text(
 )
 
 # ==========================================
-# 15. WYŚWIETLENIE RYSUNKU
+# 16. WYŚWIETLENIE RYSUNKU
 # ==========================================
 
 st.pyplot(fig)
 
 plt.close(fig)
 
-st.success("❄️ Życzymy magicznych i śnieżnych Świąt! 🎅")
+st.success("❄️ Życzymy magicznych i śnieżnych Świąt! 🎅🎁")
